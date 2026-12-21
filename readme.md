@@ -1,18 +1,15 @@
-<div align="center">
+![Hariprasath S K: backend development, cybersecurity, and open source.](./assets/field-notes.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=190&section=header&text=Hariprasath%20S%20K&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Cybersecurity%20%7C%20Cloud%20%7C%20DevOps&descAlignY=56&animation=fadeIn" width="100%" alt="Animated blue wave header" />
+> Follow the packet. Fix what breaks.
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Hariprasath+%F0%9F%91%8B;Cybersecurity+Student+%7C+Builder;Exploring+Cloud+Security+%26+DevOps;Breaking+things+in+labs%2C+fixing+them+with+code" alt="Animated typing introduction" />
-</a>
+[Browse repos](https://github.com/hari-107?tab=repositories) · [See my contributions](#-open-source-contributions)
 
-<br/>
+<details>
+<summary>Field note 01 · What happens if the queue goes down?</summary>
 
-<img src="https://komarev.com/ghpvc/?username=hari-107&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
-<a href="https://github.com/hari-107?tab=followers"><img src="https://img.shields.io/github/followers/hari-107?style=for-the-badge&logo=github&color=0f172a" alt="GitHub followers" /></a>
-<a href="https://github.com/hari-107?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-06b6d4?style=for-the-badge&logo=github" alt="Explore repositories" /></a>
+In my [Email Job Scheduler](https://github.com/hari-107/email-scheduler), PostgreSQL keeps a record of pending work. On restart, the scheduler uses that record to find jobs that never made it into Redis and requeues them with stable job IDs.
 
-</div>
+</details>
 
 ---
 
