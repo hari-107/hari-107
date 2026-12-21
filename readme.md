@@ -63,10 +63,10 @@ I'm a **Computer Science and Cybersecurity student** who learns best by building
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📦 VIKMO DealerDesk</h3>
-      An inventory and dealer-management application with product, order, and forecasting features.
+      <h3>📬 Email Job Scheduler</h3>
+      Schedules emails with BullMQ and Redis. PostgreSQL tracks pending jobs so they can be recovered after a restart, and a Next.js dashboard shows their status.
       <br/><br/>
-      <a href="https://github.com/hari-107/vikmo"><img src="https://img.shields.io/badge/View%20Repository-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="View VIKMO DealerDesk repository" /></a>
+      <a href="https://github.com/hari-107/email-scheduler"><img src="https://img.shields.io/badge/View%20Repository-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="View Email Job Scheduler repository" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>🧰 More Experiments</h3>
@@ -108,7 +108,9 @@ I'm a **Computer Science and Cybersecurity student** who learns best by building
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hari-107&theme=tokyo-night&hide_border=true&area=true" alt="Animated GitHub activity graph" width="100%" />
+  <a href="https://github.com/hari-107#contributions"><img src="./assets/contribution-signal.svg" alt="Contribution Signal: 27 GitHub contributions from November 20 to December 20, 2026" width="100%" /></a>
+  <br/>
+  <a href="https://github.com/hari-107#contributions">View live contributions on GitHub</a>
 </div>
 
 ---
