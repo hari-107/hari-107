@@ -81,6 +81,7 @@ I'm a **Computer Science and Cybersecurity student** who learns best by building
 
 ## 🌱 Open Source Contributions
 
+- **OmniRoute** — Diagnosed and reported a cached-quota bug that incorrectly presented a local retry timer as Kiro's credit reset time. Proposed regression tests; the upstream fix separates both timestamps while preserving quota enforcement. [My report #23838](https://github.com/cheaper-inference/OmniRoute/issues/23838) · [Merged fix #23847](https://github.com/cheaper-inference/OmniRoute/pull/23847) by gaurav0107
 - **AlterSend** — Built a shared “Copy all texts” action for desktop, mobile, and web that preserves snippet order and whitespace. [Merged PR #106](https://github.com/denislupookov/altersend/pull/106) · [Separate whitespace bug report #104](https://github.com/denislupookov/altersend/issues/104)
 - **django-import-export** — Diagnosed and reported a CLI bug that returned success after rejecting a row. The upstream fix now reports validation failures and rolls back the import when transactions are enabled. [My report #2244](https://github.com/django-import-export/django-import-export/issues/2244) · [Merged fix #2247](https://github.com/django-import-export/django-import-export/pull/2247) by Abdeldjalil Chougui
 - **REA** — Added Erlang BEAM local-function reporting in [open PR #18624](https://github.com/morluto/rea/pull/18624). Separately, reported an HTML script-resolution bug in [#17782](https://github.com/morluto/rea/issues/17782), fixed by sx4im in [merged PR #17789](https://github.com/morluto/rea/pull/17789).
