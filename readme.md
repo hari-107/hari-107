@@ -11,7 +11,7 @@
 ## 🎮 Player profile
 
 ```text
-PLAYER .......... Hariprasath S K (Hari)
+PLAYER .......... Hari
 CLASS ........... Computer Science & Cybersecurity student
 MAIN QUEST ...... build backends that survive a crash
 SIDE QUEST ...... find bugs in other people's code
