@@ -140,7 +140,6 @@ It runs 11 checks, from DNS lookups to SQL injection and XSS tests, and hands yo
 
 - 🔐 **[Crypto Lab](https://github.com/hari-107/crypto-lab):** my very first project. It has a magic button that guesses how a message was scrambled.
 - 🧩 **[Crypto Puzzle](https://github.com/hari-107/crpto_puzzle_main):** a timed cryptography quiz with a scoreboard.
-- 🚚 **[VIKMO Dealer Desk](https://github.com/hari-107/vikmo):** inventory, orders and demand forecasts for an automotive distributor.
 
 ## 🐛 Bug hunting in other people's code
 
