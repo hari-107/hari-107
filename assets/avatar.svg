@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>A rubber duck side-eyes a ladybug sitting on its head</title>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="2.6" fill="#B7D2FF"/>
+    </pattern>
+    <clipPath id="above-water"><path d="M-16 400q16 -8 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0V-16H-16Z"/></clipPath>
+  </defs>
+  <rect width="512" height="512" fill="#A0C4FF"/>
+  <rect width="512" height="512" fill="url(#dots)"/>
+
+  <!-- confetti and sparkles -->
+  <rect x="333" y="76" width="22" height="8" rx="4" fill="#FF6B6B" transform="rotate(28 344 80)"/>
+  <rect x="99" y="326" width="22" height="8" rx="4" fill="#6BCB77" transform="rotate(-30 110 330)"/>
+  <circle cx="80" cy="290" r="7" fill="#FF6B6B"/>
+  <path d="M105 105Q105 125 125 125Q105 125 105 145Q105 125 85 125Q105 125 105 105Z" fill="#FFD93D" stroke="#2B2D42" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M400 106Q400 120 414 120Q400 120 400 134Q400 120 386 120Q400 120 400 106Z" fill="#FFD93D" stroke="#2B2D42" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M440 190Q440 200 450 200Q440 200 440 210Q440 200 430 200Q440 200 440 190Z" fill="#FFD93D" stroke="#2B2D42" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- water -->
+  <path d="M-16 400q16 -8 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0V530H-16Z" fill="#4D96FF"/>
+
+  <!-- body and wing, clipped at the waterline so the duck floats -->
+  <g clip-path="url(#above-water)">
+    <path d="M185 377C160 300 220 270 302.3 294.2C359.8 296.5 389.7 296.5 433.4 259.7C451.8 291.9 451.8 337.9 426.5 374.7C398.9 423 205.7 432.2 185 377Z"
+          fill="#FFD93D" stroke="#2B2D42" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M288.5 335.6C316.1 310.3 375.9 314.9 389.7 342.5C371.3 367.8 318.4 372.4 295.4 356.3Z"
+          fill="#F9C22E" stroke="#2B2D42" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M318.4 340.2q18.4 -6.9 39.1 2.3" fill="none" stroke="#2B2D42" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- head -->
+  <circle cx="210" cy="226" r="98" fill="#FFD93D" stroke="#2B2D42" stroke-width="6"/>
+  <path d="M210 131c-9.5 -31.6 15.8 -47.4 31.6 -31.6M229 131c6.3 -25.3 34.8 -25.3 37.9 -6.3"
+        fill="none" stroke="#2B2D42" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="222" cy="267" rx="20" ry="12" fill="#FFADAD"/>
+
+  <!-- side-eye at the bug, with one raised eyebrow -->
+  <circle cx="175" cy="207" r="21" fill="#fff" stroke="#2B2D42" stroke-width="5"/>
+  <circle cx="182.5" cy="204.3" r="12" fill="#2B2D42"/>
+  <circle cx="178.5" cy="199.5" r="4" fill="#fff"/>
+  <path d="M146 180Q166 156 196 166" fill="none" stroke="#2B2D42" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- beak -->
+  <path d="M122 218C90 206 52 218 56 238C60 258 92 266 124 254Z"
+        fill="#FF9F1C" stroke="#2B2D42" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M58 240q32 9 64 -4" fill="none" stroke="#2B2D42" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- the bug, staring back -->
+  <g transform="translate(302 162) rotate(-110) scale(1.15)">
+    <g stroke="#2B2D42" stroke-width="4" stroke-linecap="round" fill="none">
+      <path d="M-19 -12l-12 -6M-21 0h-14M-19 12l-12 6M19 -12l12 -6M21 0h14M19 12l12 6"/>
+      <path d="M-7 -26c-4 -10 -12 -14 -16 -12M7 -26c4 -10 12 -14 16 -12"/>
+    </g>
+    <circle cx="-24" cy="-38" r="4" fill="#2B2D42"/>
+    <circle cx="24" cy="-38" r="4" fill="#2B2D42"/>
+    <circle cx="0" cy="-20" r="11" fill="#2B2D42"/>
+    <circle cx="-4" cy="-22" r="3.4" fill="#fff"/>
+    <circle cx="4" cy="-22" r="3.4" fill="#fff"/>
+    <circle cx="-3.4" cy="-21.4" r="1.5" fill="#2B2D42"/>
+    <circle cx="4.6" cy="-21.4" r="1.5" fill="#2B2D42"/>
+    <circle cx="0" cy="4" r="21" fill="#E63946" stroke="#2B2D42" stroke-width="4"/>
+    <path d="M0 -16v41" stroke="#2B2D42" stroke-width="3.5"/>
+    <circle cx="-9" cy="-2" r="4" fill="#2B2D42"/>
+    <circle cx="10" cy="-3" r="4.5" fill="#2B2D42"/>
+    <circle cx="-8" cy="13" r="3.5" fill="#2B2D42"/>
+    <circle cx="9" cy="13" r="3.5" fill="#2B2D42"/>
+  </g>
+
+  <!-- waterline and ripples -->
+  <path d="M-16 400q16 -8 32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0t32 0" fill="none" stroke="#2B2D42" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
+    <path d="M140 436q12 -7 24 0"/>
+    <path d="M360 452q12 -7 24 0"/>
+    <path d="M240 470q12 -7 24 0"/>
+  </g>
+</svg>
